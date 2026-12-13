@@ -1,0 +1,6 @@
+# Local SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+*-journal
+
